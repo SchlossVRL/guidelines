@@ -83,40 +83,18 @@
         const preload = {
             type: jsPsychPreload,
             images: [
-                'images/ExampleLitRate_NonTrunc.png',
-                'images/Salmon_Trunc.png',
-                'images/AvgEmployRate_NonTrunc_L_1.png',
-                'images/Vaccines_NonTrunc_L_1.png',
-                'images/LifeExpec_NonTrunc_L_1.png',
-                'images/PostHighComplete_NonTrunc_L_1.png',
-                'images/AnimalThreat_Trunc_L_1.png',
-                'images/SpaceVisit_Trunc_L_1.png',
-                'images/PlastWaste_Trunc_L_1.png',
-                'images/LeadingDeath_Trunc_L_1.png',
-                'images/Football_NonTrunc_S_1.png',
-                'images/WiFiSpeed_NonTrunc_S_1.png',
-                'images/CollegeEnroll_NonTrunc_S_1.png',
-                'images/Screentime_NonTrunc_S_1.png',
-                'images/InternetUse_Trunc_S_1.png',
-                'images/LiteracyRate_Trunc_S_1.png',
-                'images/SocialMedia_Trunc_S_1.png',
-                'images/FootwearRev_Trunc_S_1.png',
-                'images/AvgEmployRate_Trunc_L_2.png',
-                'images/Vaccines_Trunc_L_2.png',
-                'images/LifeExpec_Trunc_L_2.png',
-                'images/PostHighComplete_Trunc_L_2.png',
-                'images/AnimalThreat_NonTrunc_L_2.png',
-                'images/SpaceVisit_NonTrunc_L_2.png',
-                'images/PlastWaste_NonTrunc_L_2.png',
-                'images/LeadingDeath_NonTrunc_L_2.png',
-                'images/Football_Trunc_S_2.png',
-                'images/WiFiSpeed_Trunc_S_2.png',
-                'images/CollegeEnroll_Trunc_S_2.png',
-                'images/Screentime_Trunc_S_2.png',
-                'images/InternetUse_NonTrunc_S_2.png',
-                'images/LiteracyRate_NonTrunc_S_2.png',
-                'images/SocialMedia_NonTrunc_S_2.png',
-                'images/FootwearRev_NonTrunc_S_2.png'
+                'images/Groundwater_NonTrunc_L_1.png',
+                'images/MarineEff_NonTrunc_L_1.png',
+                'images/MineralProd_NonTrunc_L_1.png',
+                'images/SeaAnom_NonTrunc_L_1.png',
+                'images/CompUse_NonTrunc_S_1.png',
+                'images/PhysActivity_NonTrunc_S_1.png',
+                'images/Groundwater_Trunc_L_2.png',
+                'images/MarineEff_Trunc_L_2.png',
+                'images/MineralProd_Trunc_L_2.png',
+                'images/SeaAnom_Trunc_L_2.png',
+                'images/CompUse_Trunc_S_2.png',
+                'images/PhysActivity_Trunc_S_2.png'
             ]
         };
         timeline.push(preload);
@@ -124,42 +102,22 @@
         // condition A pairs (CHANGE BLOCK SIZE TO FIT # OF PAIRS)
         var conditionA_pairs = [
  
-        { texture: "images/AvgEmployRate_NonTrunc_L_1.png", text: "This chart shows the average employment rates in Los Angeles and Chicago over different years." },
-        { texture: "images/Vaccines_NonTrunc_L_1.png", text: "This chart shows Measles/DTP1 and DTP3 vaccine coverage percentage rates over different years." },
-        { texture: "images/LifeExpec_NonTrunc_L_1.png", text: "This chart shows life expectancy in the United States and Germany over different years." },
-        { texture: "images/PostHighComplete_NonTrunc_L_1.png", text: "This chart shows the rate of education completion after high school in Mongolia and Australia over different years." },
-        { texture: "images/AnimalThreat_Trunc_L_1.png", text: "This charts shows the number of threatened animal species between Mexico and Brazil as of 2024." },
-        { texture: "images/SpaceVisit_Trunc_L_1.png", text: "This chart shows the cumulative number of people in the U.S. and Russia who have traveled to space in 1979 vs. 1981." },
-        { texture: "images/PlastWaste_Trunc_L_1.png", text: "This chart shows the share of plastic waste that is either landfilled or incinerated in 2010 and 2015." },
-        { texture: "images/LeadingDeath_Trunc_L_1.png", text: "This chart shows the rates of leading causes of death in the U.S. in 2018 and 2023." },
-        { texture: "images/Football_NonTrunc_S_1.png", text: "This chart shows the percentage of total football wins for the Wisconsin Badgers and Michigan Wolverines over different years." },
-        { texture: "images/WiFiSpeed_NonTrunc_S_1.png", text: "This chart shows the average Wifi download speed in Mbps in the U.K. and U.S. over different years." },
-        { texture: "images/CollegeEnroll_NonTrunc_S_1.png", text: "This chart shows total student enrollment at UW-Seattle and the UW-Madison over different years." },
-        { texture: "images/Screentime_NonTrunc_S_1.png", text: "This chart shows average screentime use for Youtube and TikTok in minutes across different years." },
-        { texture: "images/InternetUse_Trunc_S_1.png", text: "This chart shows the global share of internet users of different age groups accessing e-mail services as of 2025." },
-        { texture: "images/LiteracyRate_Trunc_S_1.png", text: "This chart shows the global youth literacy rate between 2020 and 2024, by gender." },
-        { texture: "images/SocialMedia_Trunc_S_1.png", text: "This chart shows the distribution of social media platform usage in Brazil as of August 2024, by gender." },
-        { texture: "images/FootwearRev_Trunc_S_1.png", text: "This chart shows the revenue in the footwear market between the U.S. and China in 2020 and 2025." }
+        { texture: "images/Groundwater_NonTrunc_L_1.png", text: "This chart shows the rate of chloride ion and nitrate nitrogen levels exceeding groundwater quality standards in South Korea in 2015 and 2019." },
+        { texture: "images/MarineEff_NonTrunc_L_1.png", text: "This chart compares how effective coral reef related Marine Protected Areas (MPAs) were in the Indian Ocean and the Middle East in 2011." },
+        { texture: "images/MineralProd_NonTrunc_L_1.png", text: "This chart shows the global production volume of cobalt and lithium, in 2024 and 2025." },
+        { texture: "images/SeaAnom_NonTrunc_L_1.png", text: "This chart shows sea surface temperature anomalies in Europe and the North Sea in 2012 and 2020." },
+        { texture: "images/CompUse_NonTrunc_S_1.png", text: "This chart shows hazard ratios for long-term sickness absence by weekly computer use." },
+        { texture: "images/PhysActivity_NonTrunc_S_1.png", text: "This chart shows the relative risk of postmenopausal breast cancer by physical activity level." }
         ];
 
         // Condition B pairs
         var conditionB_pairs = [
-        { texture: "images/AvgEmployRate_Trunc_L_2.png", text: "This chart shows the average employment rates in Los Angeles and Chicago over different years." },
-        { texture: "images/Vaccines_Trunc_L_2.png", text: "This chart shows Measles/DTP1 and DTP3 vaccine coverage percentage rates over different years." },
-        { texture: "images/LifeExpec_Trunc_L_2.png", text: "This chart shows life expectancy in the United States and Germany over different years." },
-        { texture: "images/PostHighComplete_Trunc_L_2.png", text: "This chart shows the rate of education completion after high school in Mongolia and Australia over different years." },
-        { texture: "images/AnimalThreat_NonTrunc_L_2.png", text: "This charts shows the number of threatened animal species between Mexico and Brazil as of 2024." },
-        { texture: "images/SpaceVisit_NonTrunc_L_2.png", text: "This chart shows the cumulative number of people in the U.S. and Russia who have traveled to space in 1979 vs. 1981." },
-        { texture: "images/PlastWaste_NonTrunc_L_2.png", text: "This chart shows the share of plastic waste that is either landfilled or incinerated in 2010 and 2015." },
-        { texture: "images/LeadingDeath_NonTrunc_L_2.png", text: "This chart shows the rates of leading causes of death in the U.S. in 2018 and 2023." },
-        { texture: "images/Football_Trunc_S_2.png", text: "This chart shows the percentage of total football wins for the Wisconsin Badgers and Michigan Wolverines over different years." },
-        { texture: "images/WiFiSpeed_Trunc_S_2.png", text: "This chart shows the average Wifi download speed in Mbps in the U.K. and U.S. over different years." },
-        { texture: "images/CollegeEnroll_Trunc_S_2.png", text: "This chart shows total student enrollment at UW-Seattle and the UW-Madison over different years." },
-        { texture: "images/Screentime_Trunc_S_2.png", text: "This chart shows average screentime use for Youtube and TikTok in minutes across different years." },
-        { texture: "images/InternetUse_NonTrunc_S_2.png", text: "This chart shows the global share of internet users of different age groups accessing e-mail services as of 2025." },
-        { texture: "images/LiteracyRate_NonTrunc_S_2.png", text: "This chart shows the global youth literacy rate between 2020 and 2024, by gender." },
-        { texture: "images/SocialMedia_NonTrunc_S_2.png", text: "This chart shows the distribution of social media platform usage in Brazil as of August 2024, by gender." },
-        { texture: "images/FootwearRev_NonTrunc_S_2.png", text: "This chart shows the revenue in the footwear market between the U.S. and China in 2020 and 2025." }
+        { texture: "images/Groundwater_Trunc_L_2.png", text: "This chart shows the rate of chloride ion and nitrate nitrogen levels exceeding groundwater quality standards in South Korea in 2015 and 2019." },
+        { texture: "images/MarineEff_Trunc_L_2.png", text: "This chart compares how effective coral reef related Marine Protected Areas (MPAs) were in the Indian Ocean and the Middle East in 2011." },
+        { texture: "images/MineralProd_Trunc_L_2.png", text: "This chart shows the global production volume of cobalt and lithium, in 2024 and 2025." },
+        { texture: "images/SeaAnom_Trunc_L_2.png", text: "This chart shows sea surface temperature anomalies in Europe and the North Sea in 2012 and 2020." },
+        { texture: "images/CompUse_Trunc_S_2.png", text: "This chart shows hazard ratios for long-term sickness absence by weekly computer use." },
+        { texture: "images/PhysActivity_Trunc_S_2.png", text: "This chart shows the relative risk of postmenopausal breast cancer by physical activity level." }
         ];
 
         //MAKE SURE TO ADD IMAGES TO PRELOAD!!!!!!
